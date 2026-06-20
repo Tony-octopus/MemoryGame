@@ -357,7 +357,7 @@ function App() {
     <div className="app-wrapper">
       <header className="app-header">
         <h1 className="app-title">Memory Game</h1>
-        <p className="app-subtitle">A warm and inviting card matching challenge</p>
+        <p className="app-subtitle">A card matching game to test memory</p>
       </header>
 
       <div className="game-layout">
